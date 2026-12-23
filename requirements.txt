@@ -2,3 +2,4 @@ torch>=2.0
 numpy<2.0
 pandas
 scipy
+pyarrow==16.1.0
